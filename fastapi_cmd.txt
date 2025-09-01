@@ -1,0 +1,6 @@
+tasklist /FI "IMAGENAME eq python.exe"
+taskkill /F /IM python.exe
+
+# run app
+- go venv dir and run activate
+- uvicorn main:app --reload
